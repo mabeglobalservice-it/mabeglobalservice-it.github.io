@@ -131,14 +131,16 @@
             <div><span class="check">✓</span><span>Attribution selon la catégorie, les spécialités et la charge</span></div>
             <div><span class="check">✓</span><span>Quatre rôles : employé, technicien, superviseur, administrateur</span></div>
             <div><span class="check">✓</span><span>SLA, approbations, inventaire, licences et base de connaissances</span></div>
+            <div><span class="check">✓</span><span>Un espace personnel par rôle : « Mon espace », « Ma journée », « À traiter maintenant »</span></div>
+            <div><span class="check">✓</span><span>Journal des connexions et quota d’IA par utilisateur pour l’administrateur</span></div>
           </div>
           <div class="tech-stack"><span>NestJS</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Redis</span><span>Docker</span><span>GitHub Actions</span><span>API Claude</span></div>
-          <div class="security-note"><span>◇</span><p><strong>Sécurité dès la conception :</strong> aucune inscription publique, tentatives de connexion limitées, approbation humaine obligatoire pour les scripts sensibles, journal d’audit, compte de démonstration en lecture seule et plafond quotidien d’utilisation de l’IA.</p></div>
+          <div class="security-note"><span>◇</span><p><strong>Sécurité dès la conception :</strong> aucune inscription publique, tentatives de connexion limitées et journalisées, mot de passe oublié par lien à usage unique, sessions fermées dès qu’un compte change, approbation humaine obligatoire pour les scripts sensibles, journal d’audit, compte de démonstration en lecture seule et quota d’IA par utilisateur.</p></div>
           <div class="project-actions">
             <a class="button button-primary" href="https://ai-help-desk-frontend.onrender.com" target="_blank" rel="noopener">Essayer la démo <span>↗</span></a>
             <a class="button button-ghost" href="https://github.com/mabeglobalservice-it/Ai-help-desk-v2" target="_blank" rel="noopener">Voir le code <span>↗</span></a>
           </div>
-          <p class="project-disclaimer">Compte visiteur : <b>visiteur@demo.example</b> · mot de passe <b>DEMO2026</b> (lecture seule). Le premier chargement peut prendre jusqu’à une minute, le temps que le serveur se réveille.</p>
+          <p class="project-disclaimer">Compte visiteur : <b>visiteur@demo.example</b> · mot de passe <b>DEMO2026</b> (lecture seule). En semaine, de 8 h à 20 h (heure de Montréal), la démo s’ouvre tout de suite ; en dehors de cette plage, le premier chargement peut prendre environ une minute.</p>
         </div>
       </article>
       <article class="project-video">
@@ -151,6 +153,24 @@
           <source src="assets/ai-help-desk-presentation.mp4" type="video/mp4">
           Votre navigateur ne lit pas cette vidéo. <a href="assets/ai-help-desk-presentation.mp4">Télécharger la vidéo</a>.
         </video>
+      </article>
+      <article class="project-updates" aria-labelledby="ameliorations-titre">
+        <div class="updates-head">
+          <span class="card-label">JOURNAL DES AMÉLIORATIONS · DÉCEMBRE 2026</span>
+          <h3 id="ameliorations-titre">L’application progresse, étape par étape</h3>
+          <p>Chaque amélioration est livrée sur une branche séparée, avec une demande de fusion et une entrée dans le <a href="https://github.com/mabeglobalservice-it/Ai-help-desk-v2/blob/main/CHANGELOG.md" target="_blank" rel="noopener">journal des modifications ↗</a> du dépôt.</p>
+        </div>
+        <ol class="updates-list">
+          <li><span class="update-step">ÉTAPE 1</span><h4>Sécurité renforcée et « Mot de passe oublié »</h4><p>Lien à usage unique valable 30 minutes, sessions fermées dès qu’un mot de passe change ou qu’un compte est désactivé, pièces jointes vérifiées avant enregistrement et serveur qui ne tourne plus en administrateur (root).</p></li>
+          <li><span class="update-step">ÉTAPE 2</span><h4>Plus simple pour chaque rôle</h4><p>Recherche instantanée dans les tickets, vues rapides selon le rôle, tri par échéance et écran d’attente pendant le réveil du serveur.</p></li>
+          <li><span class="update-step">ÉTAPE 3</span><h4>Un espace par rôle</h4><p>« Mon espace » pour l’employé, « Ma journée » pour le technicien et une ligne « À traiter maintenant » pour le superviseur et l’administrateur.</p></li>
+          <li><span class="update-step">ÉTAPE 4</span><h4>Vers la qualité production</h4><p>Quota d’IA par utilisateur réglable par l’administrateur, journal des connexions avec alerte après 5 échecs, bouton pour afficher le mot de passe, Node 22 et dépendances à jour, démo gardée éveillée en semaine.</p></li>
+        </ol>
+        <div class="updates-proof">
+          <span><b>334</b> tests backend réussis</span>
+          <span><b>0</b> vulnérabilité connue dans les dépendances de production</span>
+          <span><b>4</b> étapes livrées en décembre 2026</span>
+        </div>
       </article>
       <div class="project-gallery">
         <a href="assets/shot-ia-question.jpg" target="_blank" rel="noopener"><img src="assets/shot-ia-question.jpg" alt="L'assistant IA pose une question de clarification à l'employé" loading="lazy"><span>L’IA pose les bonnes questions</span></a>
