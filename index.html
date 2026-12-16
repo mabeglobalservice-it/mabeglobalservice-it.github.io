@@ -135,7 +135,7 @@
             <div><span class="check">✓</span><span>Journal des connexions et quota d’IA par utilisateur pour l’administrateur</span></div>
           </div>
           <div class="tech-stack"><span>NestJS</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Redis</span><span>Docker</span><span>GitHub Actions</span><span>API Claude</span></div>
-          <div class="security-note"><span>◇</span><p><strong>Sécurité dès la conception :</strong> aucune inscription publique, tentatives de connexion limitées et journalisées, mot de passe oublié par lien à usage unique, sessions fermées dès qu’un compte change, approbation humaine obligatoire pour les scripts sensibles, journal d’audit, compte de démonstration en lecture seule et quota d’IA par utilisateur.</p></div>
+          <div class="security-note"><span>◇</span><p><strong>Sécurité dès la conception :</strong> aucune inscription publique, double authentification pour les administrateurs, tentatives de connexion limitées et journalisées, mot de passe oublié par lien à usage unique, sessions fermées dès qu’un compte change, approbation humaine obligatoire pour les scripts sensibles, journal d’audit, compte de démonstration en lecture seule et quota d’IA par utilisateur.</p></div>
           <div class="project-actions">
             <a class="button button-primary" href="https://ai-help-desk-frontend.onrender.com" target="_blank" rel="noopener">Essayer la démo <span>↗</span></a>
             <a class="button button-ghost" href="https://github.com/mabeglobalservice-it/Ai-help-desk-v2" target="_blank" rel="noopener">Voir le code <span>↗</span></a>
@@ -165,6 +165,17 @@
           Votre navigateur ne lit pas cette vidéo. <a href="assets/ai-help-desk-etape-3.mp4">Télécharger la vidéo</a>.
         </video>
       </article>
+      <article class="project-video" aria-labelledby="video-etape-5-titre">
+        <div class="video-copy">
+          <span class="card-label">ÉPISODE · ÉTAPE 5 · 1 MIN 29</span>
+          <h3 id="video-etape-5-titre">Plus sûr, testé, surveillé</h3>
+          <p>La double authentification pour les administrateurs, avec code QR et codes de secours. Des tests qui ouvrent un vrai navigateur à chaque changement. Et des alertes par courriel quand le serveur plante ou que la démo ne répond plus, sans service payant de plus.</p>
+        </div>
+        <video controls preload="none" playsinline poster="assets/ai-help-desk-etape-5-poster.jpg" width="1920" height="1080">
+          <source src="assets/ai-help-desk-etape-5.mp4" type="video/mp4">
+          Votre navigateur ne lit pas cette vidéo. <a href="assets/ai-help-desk-etape-5.mp4">Télécharger la vidéo</a>.
+        </video>
+      </article>
       <article class="project-updates" aria-labelledby="ameliorations-titre">
         <div class="updates-head">
           <span class="card-label">JOURNAL DES AMÉLIORATIONS · DÉCEMBRE 2026</span>
@@ -176,11 +187,13 @@
           <li><span class="update-step">ÉTAPE 2</span><h4>Plus simple pour chaque rôle</h4><p>Recherche instantanée dans les tickets, vues rapides selon le rôle, tri par échéance et écran d’attente pendant le réveil du serveur.</p></li>
           <li><span class="update-step">ÉTAPE 3</span><h4>Un espace par rôle</h4><p>« Mon espace » pour l’employé, « Ma journée » pour le technicien et une ligne « À traiter maintenant » pour le superviseur et l’administrateur.</p></li>
           <li><span class="update-step">ÉTAPE 4</span><h4>Vers la qualité production</h4><p>Quota d’IA par utilisateur réglable par l’administrateur, journal des connexions avec alerte après 5 échecs, bouton pour afficher le mot de passe, Node 22 et dépendances à jour, démo gardée éveillée en semaine.</p></li>
+          <li><span class="update-step">ÉTAPE 5</span><h4>Plus sûr, testé, surveillé</h4><p>Double authentification avec Microsoft Authenticator, codes de secours et clé chiffrée en base, exigible pour les administrateurs. Tests dans un vrai navigateur à chaque changement. Alertes par courriel si le serveur plante ou si la démo ne répond plus.</p></li>
         </ol>
         <div class="updates-proof">
-          <span><b>334</b> tests backend réussis</span>
+          <span><b>406</b> tests backend réussis</span>
+          <span><b>4</b> rôles testés dans un vrai navigateur à chaque changement</span>
           <span><b>0</b> vulnérabilité connue dans les dépendances de production</span>
-          <span><b>4</b> étapes livrées en décembre 2026</span>
+          <span><b>5</b> étapes livrées en décembre 2026</span>
         </div>
       </article>
       <div class="project-gallery">
